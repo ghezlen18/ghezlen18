@@ -4,10 +4,6 @@
   <a href="https://www.linkedin.com/in/gasmi-ghezlene-842958322/">LinkedIn</a>
 </p>
 
-## About me
-
-I’m a 4th-year AI Engineering student at ENSIA, with experience in machine learning, deep learning, computer vision, NLP, time-series analysis, and optimization. I’m currently researching explainable AI for clinical decision support and hope to apply AI to scientific and industrial challenges, particularly pharmaceutical research and quality control.
-
 ## Research
 
 ### Explainable AI for Clinical Decision Support · *ongoing*
