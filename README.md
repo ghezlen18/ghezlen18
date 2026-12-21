@@ -1,4 +1,4 @@
-<img src="./herd.svg" width="100%" alt="Redhoua Ghezlene Gasmi in a cozy pixel-art forest with a pink-bow fawn"/>
+<img src="./herd.svg?v=fawn-branch-3" width="100%" alt="Two spotted pixel fawns with pink bows and branching antlers hop through a cocoa-colored forest"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gasmi-ghezlene-842958322/">LinkedIn</a>
@@ -12,7 +12,7 @@ Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CA
 
 <img src="./skills.svg" width="100%" alt="Pastel pixel-pill badges for XAI, machine learning, and development tools"/>
 
-<img src="./peek.svg" width="100%" alt="A pixel fawn inspects a clinical heatmap through a pink-bow magnifying glass"/>
+<img src="./peek.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers inspects a clinical heatmap through a pink-bow magnifying glass"/>
 
 <img src="./ribbon-divider.svg" width="100%" alt=""/>
 
@@ -31,7 +31,7 @@ Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CA
       <p>Reducing the number of tokens large vision models process to make them more efficient.</p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./ai-security-tree.svg" width="100%" alt="A pixel fawn climbs a pastel data tree toward a vision crystal"/>
+      <img src="./ai-security-tree.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers climbs a pastel data tree toward a vision crystal"/>
     </td>
   </tr>
 </table>
@@ -41,7 +41,7 @@ Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CA
 <table>
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="./nlp-wave-stream.svg" width="100%" alt="A pixel fawn leaps over radio waves and Arabic diacritics"/>
+      <img src="./nlp-wave-stream.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers leaps over radio waves and Arabic diacritics"/>
     </td>
     <td width="60%" valign="top">
       <h3>Arabic Text Diacritization (Tashkeel)</h3>
@@ -79,7 +79,7 @@ Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CA
 
 ## Development projects
 
-<img src="./dev-village.svg" width="100%" alt="A pixel fawn hops across four pastel development cottages"/>
+<img src="./dev-village.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers hops across four pastel development cottages"/>
 
 <table>
   <tr>
@@ -106,7 +106,7 @@ Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CA
 
 **Languages:** Arabic, French, English
 
-<img src="./friends.svg" width="100%" alt="A sitting pixel fawn says thanks for visiting the lab"/>
+<img src="./friends.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers says thanks for visiting the lab"/>
 
 <p align="center">
   <a href="#research">🎀 Tie a New Bow</a> ·
