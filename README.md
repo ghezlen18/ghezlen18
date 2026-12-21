@@ -1,88 +1,98 @@
-# Hi, I'm Gasmi Ghezlene
+<img src="./herd.svg" width="100%" alt="Redhoua Ghezlene Gasmi, 4th year AI Engineering student at ENSIA. Training models and touching grass (sometimes)."/>
 
-Third-year Artificial Intelligence student at ENSIA (National Higher School of Artificial Intelligence).
+[LinkedIn](https://www.linkedin.com/in/gasmi-ghezlene-842958322/)
 
-I am passionate about Artificial Intelligence, Machine Learning, Computer Vision, and Data Science. I enjoy building intelligent systems, solving real-world problems, and participating in technical projects and AI competitions.
+## About me
+I’m a 4th year AI Engineering student (AI specialization) at ENSIA, with project experience in machine learning, deep learning, computer vision, NLP, time-series analysis and optimization. I’m currently researching explainable AI for clinical decision support, and I want to apply AI to scientific and industrial challenges, particularly pharmaceutical research and quality control.
 
----
+## Research
+### Explainable AI for Clinical Decision Support · *ongoing*
+Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CAM, counterfactual explanations and Integrated Gradients, so that healthcare professionals can understand and trust the models.
 
-## About Me
+`XAI` `LIME` `SHAP` `Grad-CAM`
 
-* Artificial Intelligence student at ENSIA
-* Interested in Machine Learning and Deep Learning
-* Passionate about Computer Vision and Image Processing
-* Exploring Data Science and AI Research
-* Continuously learning and building new projects
+<img src="./peek.svg" width="100%" alt="deer peeking out of the grass"/>
 
----
+## AI and data science projects
 
-## Current Project
+### Membership Inference on Latent Diffusion Models
+Testing whether a given image was part of a model’s training data.
 
-### Automated OMR & Exam Grading System
+`AI security` `privacy` `diffusion models`
 
-Developing an AI-powered Optical Mark Recognition (OMR) system for automated exam grading. The project focuses on robust document alignment, bubble detection, and accurate grading under real-world scanning conditions.
+### AI Model Inversion
+Studying attacks that reconstruct training data from trained models, and the defences against them.
 
-**Key Areas**
+`AI security` `privacy`
 
-* Computer Vision
-* Image Processing
-* Document Analysis
-* Optical Mark Recognition (OMR)
-* Machine Learning
+### Token Diet for Large Vision Models
+Reducing the number of tokens large vision models process, to make them more efficient.
 
-**Goal**
+`vision models` `efficiency`
 
-Build a reliable and scalable grading system capable of handling scanned answer sheets with high accuracy and minimal manual intervention.
+### Arabic Text Diacritization (Tashkeel)
+Automatically restoring diacritics to undiacritized Arabic text.
 
----
+`NLP` `Arabic`
 
-## Areas of Interest
+### Source-to-Source Code Translation · *ongoing*
+Translating code between programming languages using NLP and sequence-model approaches.
 
-* Machine Learning
-* Deep Learning
-* Computer Vision
-* Data Science & Analytics
-* Reinforcement Learning
-* AI for Healthcare
+`NLP` `PyTorch`
 
----
+<img src="./trail.svg" width="100%" alt="small deer running"/>
 
-## Technical Skills
+### Signal Modulation Classification · *ongoing*
+Deep-learning models that recognize the modulation type of radio signals.
 
-### Programming Languages
+`deep learning` `signal processing`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+### Automatic Grading System
+Grades multiple-choice answer sheets and uses active learning to cut manual labelling.
 
-### AI & Data Science
+`OpenCV` `OCR/OMR` `active learning`
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-4285F4?style=for-the-badge)
+### Adaptive Algebra Learning
+Selects the most informative samples to personalize algebra learning with less labelled data.
 
-### Development
+`active learning` `ML`
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)
+### ENSIA Performance Analysis and Prediction
+Analysis of academic data and models that predict student performance.
 
----
+`Pandas` `scikit-learn`
 
+### Time-Series Classification
+Classifying household appliances from their power-consumption data.
 
+`time series` `scikit-learn`
 
-## Connect With Me
+<img src="./leap.svg" width="100%" alt="deer leaping"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ghezlen18)
+## Development projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/gasmi-ghezlene-842958322)
+### Blockchain-Based Laboratory Sample Custody
+Registers lab samples, tracks custody transfers and keeps a tamper-evident history of sample events.
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)](https://www.youtube.com/@itsghezlene6686)
+`Solidity` `Hardhat` `MetaMask` `Sepolia` `JavaScript`
 
----
+### JAWADI
+A web platform for the equestrian community.
 
-*"Building intelligent systems that solve real-world problems through AI and Computer Vision."*
+`PHP` `phpMyAdmin`
+
+### YOUPPIE
+A mobile application for pet owners.
+
+`Flutter`
+
+### Quran School Management System
+A management system for a Quran school.
+
+`Next.js`
+
+<img src="./trail.svg" width="100%" alt="small deer running"/>
+
+**Languages:** Arabic, French, English
+
+<img src="./friends.svg" width="100%" alt="deer friends saying thanks for stopping by"/>
