@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" role="img" aria-labelledby="title desc">
+  <title id="title">Redhoua's Forest Quest</title>
+  <desc id="desc">A starry night title banner with twinkling stars and pink accents above the forest trail.</desc>
+  <style>
+    .star{animation:twinkle 1.8s ease-in-out infinite alternate}
+    .star:nth-of-type(2n){animation-delay:.7s}
+    .title{animation:float 3s ease-in-out infinite}
+    @keyframes twinkle{from{opacity:.2}to{opacity:1}}
+    @keyframes float{50%{transform:translateY(-3px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1000" height="150" rx="18" fill="#0d1117"/>
+  <g fill="#fff">
+    <rect class="star" x="90" y="34" width="5" height="5"/><rect class="star" x="210" y="86" width="4" height="4"/>
+    <rect class="star" x="354" y="25" width="5" height="5"/><rect class="star" x="644" y="38" width="4" height="4"/>
+    <rect class="star" x="791" y="83" width="5" height="5"/><rect class="star" x="915" y="32" width="4" height="4"/>
+  </g>
+  <g fill="#ff7eb6">
+    <rect class="star" x="164" y="55" width="5" height="5"/><rect class="star" x="843" y="40" width="5" height="5"/>
+  </g>
+  <g class="title" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <text x="500" y="72" fill="#fff" font-size="33" font-weight="700">Redhoua's Forest Quest</text>
+    <text x="500" y="104" fill="#ff9bc5" font-size="15" letter-spacing="3">AI ENGINEERING · ENSIA · PRESS START</text>
+  </g>
+  <path d="M75 127H925" stroke="#293442" stroke-width="2"/>
+  <path d="M75 127H260" stroke="#ff7eb6" stroke-width="2"/>
+</svg>
