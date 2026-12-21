@@ -75,7 +75,7 @@
 
 ## Development projects
 
-<img src="./dev-village.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers hops across four pastel development cottages"/>
+<img src="./dev-village.svg?v=project-homes-2" width="100%" alt="A spotted fawn hops past project-themed homes: a sample lab, horse stable, pet-care cottage, and Quran school"/>
 
 <table>
   <tr>
