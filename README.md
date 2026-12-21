@@ -8,10 +8,6 @@
 
 ### Explainable AI for Clinical Decision Support · *ongoing*
 
-Interpreting AI predictions in clinical decision-making with LIME, SHAP, Grad-CAM, counterfactual explanations, and Integrated Gradients, so healthcare professionals can understand and trust the models.
-
-<img src="./skills.svg" width="100%" alt="Pastel pixel-pill badges for XAI, machine learning, and development tools"/>
-
 <img src="./peek.svg?v=fawn-branch-3" width="100%" alt="A spotted pixel fawn with branching antlers inspects a clinical heatmap through a pink-bow magnifying glass"/>
 
 <img src="./ribbon-divider.svg" width="100%" alt=""/>
