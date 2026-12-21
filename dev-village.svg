@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 230" role="img" aria-labelledby="title desc">
+  <title id="title">Development village</title>
+  <desc id="desc">A pink-bow deer hops above four cottages representing development projects.</desc>
+  <style>
+    .bg{fill:#0d1117}
+    .grass{fill:#2ea043}
+    .wall{fill:#21262d;stroke:#30363d;stroke-width:2}
+    .roof-pink{fill:#ff4d94}
+    .roof-blue{fill:#58a6ff}
+    .roof-gold{fill:#f2cc60}
+    .roof-green{fill:#3fb950}
+    .label{fill:#fff;font:bold 12px 'Courier New',monospace}
+    .sub{fill:#b8c2cc;font:10px 'Courier New',monospace}
+    .roof-hop{animation:hopRoofs 8s infinite ease-in-out}
+    @keyframes hopRoofs{0%{transform:translate(30px,165px)}15%,25%{transform:translate(115px,68px)}40%,50%{transform:translate(305px,68px)}65%,75%{transform:translate(495px,68px)}88%{transform:translate(685px,68px)}100%{transform:translate(860px,165px) rotate(10deg)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect class="bg" width="850" height="230" rx="12"/>
+  <rect class="grass" x="0" y="205" width="850" height="25" rx="4"/>
+  <g transform="translate(75 110)">
+    <rect class="wall" x="10" y="25" width="110" height="70" rx="4"/>
+    <polygon class="roof-blue" points="0,25 65,0 130,25"/>
+    <text class="label" x="65" y="55" text-anchor="middle">LAB CUSTODY</text>
+    <text class="sub" x="65" y="75" text-anchor="middle">Solidity · Web3</text>
+  </g>
+  <g transform="translate(265 110)">
+    <rect class="wall" x="10" y="25" width="110" height="70" rx="4"/>
+    <polygon class="roof-pink" points="0,25 65,0 130,25"/>
+    <text class="label" x="65" y="55" text-anchor="middle">JAWADI</text>
+    <text class="sub" x="65" y="75" text-anchor="middle">PHP · MySQL</text>
+  </g>
+  <g transform="translate(455 110)">
+    <rect class="wall" x="10" y="25" width="110" height="70" rx="4"/>
+    <polygon class="roof-gold" points="0,25 65,0 130,25"/>
+    <text class="label" x="65" y="55" text-anchor="middle">YOUPPIE</text>
+    <text class="sub" x="65" y="75" text-anchor="middle">Flutter app</text>
+  </g>
+  <g transform="translate(645 110)">
+    <rect class="wall" x="10" y="25" width="110" height="70" rx="4"/>
+    <polygon class="roof-green" points="0,25 65,0 130,25"/>
+    <text class="label" x="65" y="55" text-anchor="middle">QURAN SCHOOL</text>
+    <text class="sub" x="65" y="75" text-anchor="middle">Next.js</text>
+  </g>
+  <g class="roof-hop">
+    <path d="M12,26 2,38 6,40 16,28Zm6,0L10,40l4,2 11-14m11-2 12,8-3,4-14-9m5-5 13,7-2,4-15-7" fill="#b5763a"/>
+    <path d="m8,18-8-6 4,11z" fill="#fff5eb"/>
+    <rect x="8" y="14" width="34" height="15" rx="7" fill="#d49355"/>
+    <circle cx="16" cy="19" r="1.5" fill="#fff5eb"/><circle cx="22" cy="17" r="1.5" fill="#fff5eb"/>
+    <path d="M34,18 40,2 52,4 54,11 43,14 42,22Z" fill="#d49355"/>
+    <circle cx="53" cy="7" r="2" fill="#2b1d14"/><circle cx="46" cy="7" r="1.8" fill="#111"/>
+    <path d="M43,2 41,-8m1,4 4-3m-5,1-4-3" stroke="#f5deb3" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="m41,1-6-4v7zm0,0 6-4v7z" fill="#ff4d94"/><circle cx="41" cy="1" r="2.2" fill="#ffb3d1"/>
+  </g>
+</svg>

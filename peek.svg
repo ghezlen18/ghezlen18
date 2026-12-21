@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" role="img" aria-labelledby="title desc">
+  <title id="title">A deer at the forest trail</title>
+  <desc id="desc">A spotted fawn with a pink bow peeks over a grassy edge.</desc>
+  <rect width="900" height="90" rx="14" fill="#101722"/>
+  <path d="M0 72q180-17 360 0t360 0 180 0v18H0z" fill="#214331"/>
+  <path d="M0 70q180-17 360 0t360 0 180 0" fill="none" stroke="#3fb950" stroke-width="5"/>
+  <g fill="#3fb950">
+    <path d="m89 73 10-28 3 28zm23 0 14-21 1 23zm629 0 10-28 3 28zm24 0 14-21 1 23z"/>
+  </g>
+  <g transform="translate(450 75)">
+    <path d="M-24 0v-24q1-18 25-18t25 18V0z" fill="#d49355"/>
+    <path d="M-17-23q-9-13-4-19 8 2 12 13m26 6q9-13 4-19-8 2-12 13" fill="#d49355"/>
+    <ellipse cx="-8" cy="-15" rx="3" ry="4" fill="#151515"/><ellipse cx="9" cy="-15" rx="3" ry="4" fill="#151515"/>
+    <circle cx="-7" cy="-16" r="1" fill="#fff"/><circle cx="10" cy="-16" r="1" fill="#fff"/>
+    <circle cx="-12" cy="-3" r="2" fill="#fff5eb"/><circle cx="0" cy="-1" r="2" fill="#fff5eb"/><circle cx="13" cy="-4" r="2" fill="#fff5eb"/>
+    <path d="m-4-35-7-5-6 7zm0 0 6-5 7 7z" fill="#ff4d94"/><circle cx="-4" cy="-35" r="2.5" fill="#ffb3d1"/>
+  </g>
+  <text x="42" y="49" fill="#d7e5dc" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Follow the trail through research, data, and development</text>
+</svg>

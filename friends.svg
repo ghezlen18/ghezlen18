@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for visiting</title>
+  <desc id="desc">Two fawns with pink bows stand in a green forest clearing.</desc>
+  <rect width="900" height="110" rx="14" fill="#101722"/>
+  <path d="M0 80q225-17 450 0t450 0v30H0z" fill="#214331"/>
+  <path d="M0 78q225-17 450 0t450 0" fill="none" stroke="#3fb950" stroke-width="4"/>
+  <g transform="translate(337 76)">
+    <path d="M-31 0q4-14 22-11l9-8 9 2-2 13 12 3 7 8-8 5-14-4-7 4h-17l-8-5-7 6h-5l4-11-5-8z" fill="#c78346"/>
+    <path d="M-13 0-16 20m23-20 2 20m13-23 2 21" fill="none" stroke="#a8682e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M8-13 13-29l12 2 3 8-11 5-2 8z" fill="#c78346"/>
+    <circle cx="26" cy="-23" r="2" fill="#1b1715"/>
+    <path d="M15-27 13-37m1 5 4-4m-5 2-4-3m10 3 2-5m-2 2 5-2" fill="none" stroke="#f4dfb6" stroke-width="2" stroke-linecap="round"/>
+    <path d="m12-14-6-4v7zm0 0 7-4v7z" fill="#ff4d94"/><circle cx="12" cy="-14" r="2" fill="#ffb3d1"/>
+  </g>
+  <g transform="translate(465 79) scale(.78)">
+    <path d="M-31 0q4-14 22-11l9-8 9 2-2 13 12 3 7 8-8 5-14-4-7 4h-17l-8-5-7 6h-5l4-11-5-8z" fill="#d49355"/>
+    <path d="M-13 0-16 20m23-20 2 20m13-23 2 21" fill="none" stroke="#b5763a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M8-13 13-29l12 2 3 8-11 5-2 8z" fill="#d49355"/>
+    <circle cx="26" cy="-23" r="2" fill="#1b1715"/>
+    <path d="M15-27 13-37m1 5 4-4m-5 2-4-3m10 3 2-5m-2 2 5-2" fill="none" stroke="#f4dfb6" stroke-width="2" stroke-linecap="round"/>
+    <path d="m12-14-6-4v7zm0 0 7-4v7z" fill="#ff7eb6"/><circle cx="12" cy="-14" r="2" fill="#fff"/>
+  </g>
+  <text x="500" y="48" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">Thanks for stopping by!</text>
+</svg>

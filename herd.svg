@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
+  <title id="title">Redhoua Ghezlene Gasmi</title>
+  <desc id="desc">AI Engineering student at ENSIA, with two fawns in a moonlit forest.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#101522"/>
+      <stop offset="1" stop-color="#1b302c"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="210" rx="16" fill="url(#sky)"/>
+  <circle cx="776" cy="50" r="23" fill="#f3e7bd" opacity=".92"/>
+  <g fill="#0d1117">
+    <path d="M0 164 62 53l62 111zM83 164l70-128 70 128zM664 164l68-126 68 126zM790 164l57-105 57 105z"/>
+  </g>
+  <path d="M0 164q220-28 450 0t450 0v46H0z" fill="#172322"/>
+  <text x="54" y="77" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700">Redhoua Ghezlene Gasmi</text>
+  <text x="56" y="108" fill="#d4e4dc" font-family="Segoe UI,Arial,sans-serif" font-size="16">4th-year AI Engineering student at ENSIA</text>
+  <text x="56" y="135" fill="#ff9bc5" font-family="Segoe UI,Arial,sans-serif" font-size="13">AI research · computer vision · NLP · a little time outside</text>
+  <g transform="translate(572 132) scale(.8)">
+    <path d="M-25 2q5-13 22-10l11-8 9 2-3 13 12 4 7 9-9 5-15-5-7 5h-17l-9-5-8 6h-5l5-12-5-8z" fill="#c78346"/>
+    <path d="M-10 0-14 21m22-21 3 21m14-23 3 22" fill="none" stroke="#a8682e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M10-12 15-28l11 2 3 8-11 5-2 8z" fill="#c78346"/>
+    <circle cx="27" cy="-22" r="2" fill="#1b1715"/>
+    <path d="M17-26 15-36m1 5 4-4m-5 2-4-3m10 3 2-5m-2 2 5-2" fill="none" stroke="#f4dfb6" stroke-width="2" stroke-linecap="round"/>
+    <path d="m14-13-6-4v7zm0 0 7-4v7z" fill="#ff4d94"/><circle cx="14" cy="-13" r="2" fill="#ffb3d1"/>
+  </g>
+  <g transform="translate(704 145) scale(.58)">
+    <path d="M-25 2q5-13 22-10l11-8 9 2-3 13 12 4 7 9-9 5-15-5-7 5h-17l-9-5-8 6h-5l5-12-5-8z" fill="#d49355"/>
+    <path d="M-10 0-14 21m22-21 3 21m14-23 3 22" fill="none" stroke="#b5763a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M10-12 15-28l11 2 3 8-11 5-2 8z" fill="#d49355"/>
+    <circle cx="27" cy="-22" r="2" fill="#1b1715"/>
+    <path d="M17-26 15-36m1 5 4-4m-5 2-4-3m10 3 2-5m-2 2 5-2" fill="none" stroke="#f4dfb6" stroke-width="2" stroke-linecap="round"/>
+    <path d="m14-13-6-4v7zm0 0 7-4v7z" fill="#ff7eb6"/><circle cx="14" cy="-13" r="2" fill="#fff"/>
+  </g>
+</svg>
