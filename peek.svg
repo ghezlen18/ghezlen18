@@ -1,19 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" role="img" aria-labelledby="title desc">
-  <title id="title">A deer at the forest trail</title>
-  <desc id="desc">A spotted fawn with a pink bow peeks over a grassy edge.</desc>
-  <rect width="900" height="90" rx="14" fill="#101722"/>
-  <path d="M0 72q180-17 360 0t360 0 180 0v18H0z" fill="#214331"/>
-  <path d="M0 70q180-17 360 0t360 0 180 0" fill="none" stroke="#3fb950" stroke-width="5"/>
-  <g fill="#3fb950">
-    <path d="m89 73 10-28 3 28zm23 0 14-21 1 23zm629 0 10-28 3 28zm24 0 14-21 1 23z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Pixel fawn exploring explainable AI</title>
+  <desc id="desc">A pink-bow pixel fawn inspects a clinical heatmap through a ribbon-tied magnifying glass.</desc>
+  <style>
+    .blink{animation:blink 3.2s steps(1,end) infinite;transform-box:fill-box;transform-origin:center}
+    .bow{animation:wiggle 1.3s steps(2,end) infinite;transform-box:fill-box;transform-origin:center}
+    .glow{animation:pulse 2.4s steps(2,end) infinite alternate}
+    @keyframes blink{0%,91%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    @keyframes wiggle{50%{transform:rotate(10deg)}}
+    @keyframes pulse{to{opacity:.35}}
+    @media(prefers-reduced-motion:reduce){.blink,.bow,.glow{animation:none}}
+  </style>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#FFF9FB" opacity=".13"/></pattern>
+  </defs>
+  <rect width="900" height="120" rx="12" fill="#1F181D"/>
+  <rect width="900" height="120" rx="12" fill="url(#dots)"/>
+  <text x="38" y="41" fill="#FFFDFB" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">EXPLAINABLE AI · CLINICAL XAI</text>
+  <text x="38" y="65" fill="#D9C8D1" font-family="Segoe UI,Arial,sans-serif" font-size="12">A closer look at why a model made its prediction</text>
+  <g transform="translate(350 19) scale(1.45)">
+    <g fill="#8C6D58">
+      <rect x="4" y="4" width="12" height="14"/><rect x="28" y="3" width="12" height="15"/>
+      <rect x="7" y="8" width="30" height="25"/><rect x="10" y="29" width="24" height="14"/>
+      <rect x="3" y="30" width="7" height="7"/>
+      <rect x="12" y="38" width="5" height="11"/><rect x="18" y="39" width="5" height="10"/>
+      <rect x="24" y="39" width="5" height="10"/><rect x="29" y="38" width="5" height="11"/>
+    </g>
+    <g fill="#D4B499">
+      <rect x="6" y="6" width="8" height="10"/><rect x="30" y="5" width="8" height="11"/>
+      <rect x="9" y="10" width="26" height="21"/><rect x="12" y="31" width="20" height="10"/>
+      <rect x="14" y="39" width="2" height="8"/><rect x="20" y="40" width="2" height="7"/>
+      <rect x="26" y="40" width="2" height="7"/><rect x="30" y="39" width="2" height="8"/>
+    </g>
+    <g fill="#FFFDFB">
+      <rect x="8" y="8" width="4" height="6"/><rect x="32" y="7" width="4" height="7"/>
+      <rect x="18" y="32" width="8" height="8"/>
+      <path d="M14 32h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/><path d="M28 34h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+      <rect x="4" y="32" width="4" height="3"/>
+    </g>
+    <g class="blink" fill="#47343D">
+      <rect x="12" y="17" width="7" height="9"/><rect x="25" y="17" width="7" height="9"/>
+      <rect x="13" y="18" width="2" height="2" fill="#FFFDFB"/><rect x="26" y="18" width="2" height="2" fill="#FFFDFB"/>
+      <rect x="14" y="23" width="4" height="2" fill="#FFD6E7"/><rect x="27" y="23" width="4" height="2" fill="#FFD6E7"/>
+    </g>
+    <rect x="19" y="25" width="6" height="4" fill="#FFFDFB"/><rect x="21" y="26" width="3" height="2" fill="#8C6D58"/>
+    <g class="bow">
+      <rect x="5" y="6" width="5" height="4" fill="#FFD6E7"/><rect x="13" y="6" width="5" height="4" fill="#FF9EC7"/>
+      <rect x="10" y="7" width="4" height="3" fill="#FF9EC7"/>
+    </g>
+    <rect x="16" y="30" width="13" height="4" fill="#FFD6E7"/>
+    <rect x="12" y="29" width="5" height="4" fill="#FF9EC7"/><rect x="28" y="29" width="5" height="4" fill="#FF9EC7"/>
   </g>
-  <g transform="translate(450 75)">
-    <path d="M-24 0v-24q1-18 25-18t25 18V0z" fill="#d49355"/>
-    <path d="M-17-23q-9-13-4-19 8 2 12 13m26 6q9-13 4-19-8 2-12 13" fill="#d49355"/>
-    <ellipse cx="-8" cy="-15" rx="3" ry="4" fill="#151515"/><ellipse cx="9" cy="-15" rx="3" ry="4" fill="#151515"/>
-    <circle cx="-7" cy="-16" r="1" fill="#fff"/><circle cx="10" cy="-16" r="1" fill="#fff"/>
-    <circle cx="-12" cy="-3" r="2" fill="#fff5eb"/><circle cx="0" cy="-1" r="2" fill="#fff5eb"/><circle cx="13" cy="-4" r="2" fill="#fff5eb"/>
-    <path d="m-4-35-7-5-6 7zm0 0 6-5 7 7z" fill="#ff4d94"/><circle cx="-4" cy="-35" r="2.5" fill="#ffb3d1"/>
+  <circle class="glow" cx="462" cy="58" r="24" fill="#C7CEEA" opacity=".45"/>
+  <clipPath id="lens"><circle cx="462" cy="58" r="19"/></clipPath>
+  <g clip-path="url(#lens)">
+    <rect x="440" y="36" width="44" height="44" fill="#B5EAD7"/>
+    <rect x="445" y="40" width="9" height="9" fill="#FF9EC7"/><rect x="454" y="40" width="9" height="9" fill="#C7CEEA"/>
+    <rect x="463" y="40" width="9" height="9" fill="#FFD6E7"/><rect x="472" y="40" width="9" height="9" fill="#D4B499"/>
+    <rect x="445" y="49" width="9" height="9" fill="#C7CEEA"/><rect x="454" y="49" width="9" height="9" fill="#FF9EC7"/>
+    <rect x="463" y="49" width="9" height="9" fill="#D4B499"/><rect x="472" y="49" width="9" height="9" fill="#FF9EC7"/>
+    <rect x="445" y="58" width="9" height="9" fill="#FFD6E7"/><rect x="454" y="58" width="9" height="9" fill="#D4B499"/>
+    <rect x="463" y="58" width="9" height="9" fill="#C7CEEA"/><rect x="472" y="58" width="9" height="9" fill="#B5EAD7"/>
   </g>
-  <text x="42" y="49" fill="#d7e5dc" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Follow the trail through research, data, and development</text>
+  <circle cx="462" cy="58" r="19" fill="none" stroke="#FFD6E7" stroke-width="4"/>
+  <path d="m477 73 18 18" stroke="#8C6D58" stroke-width="8"/>
+  <path d="m494 89-7 6 8 6zm0 0 7 6-8 6z" fill="#FF9EC7"/>
+  <text x="525" y="52" fill="#FFD6E7" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">LIME · SHAP · Grad-CAM</text>
+  <text x="525" y="73" fill="#D9C8D1" font-family="Segoe UI,Arial,sans-serif" font-size="12">Explanations for clinical decisions</text>
 </svg>

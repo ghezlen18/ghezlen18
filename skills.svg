@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Pastel technology badges</title>
+  <desc id="desc">Pixel-style pastel labels for AI, machine learning, data, and development skills.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#FFF9FB" opacity=".14"/></pattern>
+  </defs>
+  <rect width="900" height="230" rx="12" fill="#1F181D"/>
+  <rect width="900" height="230" rx="12" fill="url(#dots)"/>
+  <text x="32" y="28" fill="#FFFDFB" font-family="Courier New,monospace" font-size="13" font-weight="700">RIBBON-WRAPPED TOOLKIT</text>
+  <g font-family="Courier New,monospace" font-size="12" font-weight="700" text-anchor="middle">
+    <g><rect x="35" y="42" width="80" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="75" y="62" fill="#5C4335">XAI</text></g>
+    <g><rect x="125" y="42" width="80" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="165" y="62" fill="#5C4335">LIME</text></g>
+    <g><rect x="215" y="42" width="80" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="255" y="62" fill="#5C4335">SHAP</text></g>
+    <g><rect x="305" y="42" width="120" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="365" y="62" fill="#5C4335">Grad-CAM</text></g>
+    <g><rect x="435" y="42" width="110" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="490" y="62" fill="#5C4335">AI security</text></g>
+    <g><rect x="555" y="42" width="90" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="600" y="62" fill="#5C4335">privacy</text></g>
+    <g><rect x="655" y="42" width="180" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="745" y="62" fill="#5C4335">diffusion models</text></g>
+    <g><rect x="35" y="82" width="140" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="105" y="102" fill="#5C4335">vision models</text></g>
+    <g><rect x="185" y="82" width="100" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="235" y="102" fill="#5C4335">efficiency</text></g>
+    <g><rect x="295" y="82" width="80" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="335" y="102" fill="#5C4335">NLP</text></g>
+    <g><rect x="385" y="82" width="90" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="430" y="102" fill="#5C4335">Arabic</text></g>
+    <g><rect x="485" y="82" width="100" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="535" y="102" fill="#5C4335">PyTorch</text></g>
+    <g><rect x="595" y="82" width="130" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="660" y="102" fill="#5C4335">deep learning</text></g>
+    <g><rect x="735" y="82" width="150" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="810" y="102" fill="#5C4335">signal processing</text></g>
+    <g><rect x="35" y="122" width="85" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="77" y="142" fill="#5C4335">OpenCV</text></g>
+    <g><rect x="130" y="122" width="105" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="182" y="142" fill="#5C4335">OCR/OMR</text></g>
+    <g><rect x="245" y="122" width="145" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="317" y="142" fill="#5C4335">active learning</text></g>
+    <g><rect x="400" y="122" width="65" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="432" y="142" fill="#5C4335">ML</text></g>
+    <g><rect x="475" y="122" width="95" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="522" y="142" fill="#5C4335">Pandas</text></g>
+    <g><rect x="580" y="122" width="130" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="645" y="142" fill="#5C4335">scikit-learn</text></g>
+    <g><rect x="720" y="122" width="110" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="775" y="142" fill="#5C4335">time series</text></g>
+    <g><rect x="35" y="162" width="90" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="80" y="182" fill="#5C4335">Solidity</text></g>
+    <g><rect x="135" y="162" width="90" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="180" y="182" fill="#5C4335">Hardhat</text></g>
+    <g><rect x="235" y="162" width="100" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="285" y="182" fill="#5C4335">MetaMask</text></g>
+    <g><rect x="345" y="162" width="90" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="390" y="182" fill="#5C4335">Sepolia</text></g>
+    <g><rect x="445" y="162" width="65" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="477" y="182" fill="#5C4335">PHP</text></g>
+    <g><rect x="520" y="162" width="125" height="30" fill="#C7CEEA" stroke="#8C6D58" stroke-width="2"/><text x="582" y="182" fill="#5C4335">phpMyAdmin</text></g>
+    <g><rect x="655" y="162" width="85" height="30" fill="#FFD6E7" stroke="#8C6D58" stroke-width="2"/><text x="697" y="182" fill="#5C4335">Flutter</text></g>
+    <g><rect x="750" y="162" width="90" height="30" fill="#B5EAD7" stroke="#8C6D58" stroke-width="2"/><text x="795" y="182" fill="#5C4335">Next.js</text></g>
+  </g>
+</svg>

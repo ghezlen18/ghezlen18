@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 22" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Animated pixel ribbon divider</title>
+  <desc id="desc">A pastel pink ribbon with a pixel bow sliding along it.</desc>
+  <style>
+    .slide{animation:slide 7s linear infinite}
+    .spark{animation:twinkle 1.4s steps(2,end) infinite alternate}
+    @keyframes slide{from{transform:translateX(-22px)}to{transform:translateX(900px)}}
+    @keyframes twinkle{to{opacity:.3}}
+    @media(prefers-reduced-motion:reduce){.slide,.spark{animation:none}}
+  </style>
+  <path d="M0 10h900v2H0z" fill="#8C6D58"/>
+  <path d="M0 8h900v2H0zm0 6h900v2H0z" fill="#FFD6E7"/>
+  <g fill="#B5EAD7">
+    <rect x="40" y="6" width="4" height="4"/><rect x="120" y="12" width="4" height="4"/><rect x="200" y="6" width="4" height="4"/>
+    <rect x="280" y="12" width="4" height="4"/><rect x="360" y="6" width="4" height="4"/><rect x="440" y="12" width="4" height="4"/>
+    <rect x="520" y="6" width="4" height="4"/><rect x="600" y="12" width="4" height="4"/><rect x="680" y="6" width="4" height="4"/>
+    <rect x="760" y="12" width="4" height="4"/><rect x="840" y="6" width="4" height="4"/>
+  </g>
+  <g class="slide">
+    <rect x="0" y="4" width="6" height="6" fill="#FFD6E7"/><rect x="12" y="4" width="6" height="6" fill="#FF9EC7"/>
+    <rect x="6" y="8" width="6" height="6" fill="#FF9EC7"/><rect x="7" y="9" width="3" height="3" fill="#FFFDFB"/>
+  </g>
+  <g class="spark" fill="#C7CEEA"><path d="M870 3h3v8h-3zm-3 3h8v3h-8z"/></g>
+</svg>

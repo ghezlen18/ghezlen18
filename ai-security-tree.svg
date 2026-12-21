@@ -1,41 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="title desc">
-  <title id="title">AI security tree</title>
-  <desc id="desc">A fawn with a pink bow climbs a glowing data tree beneath a blue vision crystal.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Pixel AI security tree</title>
+  <desc id="desc">A latte-brown pixel fawn with pink bows climbs a mint-and-periwinkle data tree.</desc>
   <style>
-    .bg{fill:#0d1117}
-    .trunk{fill:#3b2d26}
-    .leaf{fill:#2ea043}
-    .leaf-glow{fill:#3fb950}
-    .binary{fill:#ff7eb6;font:11px 'Courier New',monospace;opacity:.75;animation:floatUp 3s ease-in-out infinite alternate}
-    .crystal{fill:#58a6ff;animation:spinFloat 2.5s ease-in-out infinite}
-    .deer-climb{animation:climbTree 6s ease-in-out infinite}
-    @keyframes floatUp{to{transform:translateY(-8px)}}
-    @keyframes spinFloat{50%{transform:translateY(-6px) scale(1.1)}}
-    @keyframes climbTree{0%,100%{transform:translate(45px,310px)}25%{transform:translate(115px,235px) rotate(-12deg)}50%{transform:translate(175px,165px)}75%{transform:translate(115px,235px) rotate(10deg)}}
-    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    .climber{animation:climb 6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}
+    .sparkle{animation:twinkle 1.8s steps(2,end) infinite alternate}
+    .eye{animation:blink 3.2s steps(1,end) infinite}
+    .ear-bow{animation:wiggle 1.2s steps(2,end) infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes climb{0%,12%{transform:translate(40px,280px)}30%{transform:translate(110px,210px)}50%,62%{transform:translate(176px,130px)}82%{transform:translate(110px,210px)}100%{transform:translate(40px,280px)}}
+    @keyframes twinkle{to{opacity:.2}}
+    @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+    @keyframes wiggle{50%{transform:rotate(10deg)}}
+    @media(prefers-reduced-motion:reduce){.climber,.sparkle,.eye,.ear-bow{animation:none}}
   </style>
-  <rect class="bg" width="320" height="380" rx="12"/>
-  <rect class="trunk" x="148" y="110" width="24" height="250" rx="6"/>
-  <rect class="leaf" x="85" y="275" width="90" height="14" rx="6"/>
-  <rect class="leaf" x="145" y="205" width="110" height="14" rx="6"/>
-  <rect class="leaf-glow" x="105" y="130" width="110" height="16" rx="8"/>
-  <text class="binary" x="45" y="180">01101001</text>
-  <text class="binary" x="215" y="260">10110110</text>
-  <text class="binary" x="55" y="95">XAI_SAFE</text>
-  <polygon class="crystal" points="160,65 174,85 160,105 146,85"/>
-  <rect class="leaf" x="0" y="355" width="320" height="25" rx="6"/>
-  <g class="deer-climb">
-    <rect x="12" y="24" width="3.5" height="16" rx="1.5" fill="#b5763a"/>
-    <rect x="18" y="24" width="3.5" height="16" rx="1.5" fill="#d49355"/>
-    <rect x="33" y="24" width="3.5" height="16" rx="1.5" fill="#b5763a"/>
-    <rect x="39" y="24" width="3.5" height="16" rx="1.5" fill="#d49355"/>
-    <polygon points="8,16 1,11 5,20" fill="#fff5eb"/>
-    <rect x="8" y="13" width="35" height="15" rx="7.5" fill="#d49355"/>
-    <circle cx="16" cy="18" r="1.5" fill="#fff5eb"/><circle cx="22" cy="16" r="1.5" fill="#fff5eb"/>
-    <path d="M35,17 40,2 52,4 54,11 43,14 42,21Z" fill="#d49355"/>
-    <circle cx="53" cy="7" r="2" fill="#2b1d14"/><circle cx="46" cy="7" r="1.8" fill="#111"/>
-    <circle cx="46.5" cy="6.5" r=".6" fill="#fff"/>
-    <path d="M43,2 41,-8m1,4 4-3m-5,1-4-3" stroke="#f5deb3" stroke-width="2" stroke-linecap="round" fill="none"/>
-    <path d="m41,1-6-4v7zm0,0 6-4v7z" fill="#ff4d94"/><circle cx="41" cy="1" r="2.2" fill="#ffb3d1"/>
-  </g>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#FFF9FB" opacity=".14"/></pattern>
+    <symbol id="fawn" viewBox="0 0 44 50">
+      <g fill="#8C6D58">
+        <rect x="4" y="4" width="12" height="14"/><rect x="28" y="3" width="12" height="15"/>
+        <rect x="7" y="8" width="30" height="25"/><rect x="10" y="29" width="24" height="14"/>
+        <rect x="3" y="30" width="7" height="7"/>
+        <rect x="12" y="38" width="5" height="11"/><rect x="18" y="39" width="5" height="10"/>
+        <rect x="24" y="39" width="5" height="10"/><rect x="29" y="38" width="5" height="11"/>
+      </g>
+      <g fill="#D4B499">
+        <rect x="6" y="6" width="8" height="10"/><rect x="30" y="5" width="8" height="11"/>
+        <rect x="9" y="10" width="26" height="21"/><rect x="12" y="31" width="20" height="10"/>
+        <rect x="14" y="39" width="2" height="8"/><rect x="20" y="40" width="2" height="7"/>
+        <rect x="26" y="40" width="2" height="7"/><rect x="30" y="39" width="2" height="8"/>
+      </g>
+      <g fill="#FFFDFB">
+        <rect x="8" y="8" width="4" height="6"/><rect x="32" y="7" width="4" height="7"/>
+        <rect x="18" y="32" width="8" height="8"/>
+        <path d="M14 32h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+        <path d="M28 34h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+        <rect x="4" y="32" width="4" height="3"/>
+        <rect x="13" y="47" width="4" height="2"/><rect x="19" y="47" width="4" height="2"/>
+        <rect x="25" y="47" width="4" height="2"/><rect x="30" y="47" width="4" height="2"/>
+      </g>
+      <g class="eye" fill="#47343D">
+        <rect x="12" y="17" width="7" height="9"/><rect x="25" y="17" width="7" height="9"/>
+        <rect x="13" y="18" width="2" height="2" fill="#FFFDFB"/><rect x="26" y="18" width="2" height="2" fill="#FFFDFB"/>
+        <rect x="14" y="23" width="4" height="2" fill="#FFD6E7"/><rect x="27" y="23" width="4" height="2" fill="#FFD6E7"/>
+      </g>
+      <rect x="19" y="25" width="6" height="4" fill="#FFFDFB"/><rect x="21" y="26" width="3" height="2" fill="#8C6D58"/>
+      <g class="ear-bow">
+        <rect x="5" y="6" width="5" height="4" fill="#FFD6E7"/><rect x="13" y="6" width="5" height="4" fill="#FF9EC7"/>
+        <rect x="10" y="7" width="4" height="3" fill="#FF9EC7"/><rect x="11" y="8" width="2" height="1" fill="#FFFDFB"/>
+      </g>
+      <g>
+        <rect x="16" y="30" width="13" height="4" fill="#FFD6E7"/>
+        <rect x="12" y="29" width="5" height="4" fill="#FF9EC7"/><rect x="28" y="29" width="5" height="4" fill="#FF9EC7"/>
+        <rect x="21" y="30" width="4" height="4" fill="#FF9EC7"/>
+      </g>
+    </symbol>
+  </defs>
+  <rect width="320" height="380" rx="12" fill="#1F181D"/>
+  <rect width="320" height="380" rx="12" fill="url(#dots)"/>
+  <text x="20" y="31" fill="#FFFDFB" font-family="Courier New,monospace" font-size="12" font-weight="700">AI SECURITY FOREST</text>
+  <g fill="#8C6D58"><rect x="147" y="77" width="26" height="275"/><rect x="60" y="270" width="110" height="13"/><rect x="145" y="199" width="117" height="13"/><rect x="98" y="126" width="116" height="14"/></g>
+  <g fill="#B5EAD7"><rect x="64" y="258" width="99" height="12"/><rect x="153" y="187" width="104" height="12"/><rect x="108" y="114" width="95" height="12"/></g>
+  <g fill="#C7CEEA"><rect x="97" y="96" width="14" height="16"/><rect x="197" y="99" width="16" height="15"/><rect x="138" y="169" width="14" height="16"/><rect x="253" y="171" width="13" height="16"/></g>
+  <text x="27" y="163" fill="#FFD6E7" font-family="Courier New,monospace" font-size="11">01101001</text>
+  <text x="207" y="239" fill="#B5EAD7" font-family="Courier New,monospace" font-size="11">10110110</text>
+  <text x="32" y="80" fill="#C7CEEA" font-family="Courier New,monospace" font-size="10">XAI_SAFE</text>
+  <g class="sparkle" fill="#FF9EC7"><path d="M155 51h4v12h-4zm-4 4h12v4h-12z"/><path d="M270 89h3v9h-3zm-3 3h9v3h-9z"/></g>
+  <rect x="148" y="52" width="24" height="24" fill="#8C6D58"/><rect x="153" y="57" width="14" height="14" fill="#C7CEEA"/>
+  <circle cx="160" cy="64" r="8" fill="#FF9EC7" opacity=".25"/>
+  <g class="climber"><use href="#fawn" width="62" height="71"/></g>
 </svg>

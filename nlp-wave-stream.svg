@@ -1,34 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="title desc">
-  <title id="title">NLP and signal wave trail</title>
-  <desc id="desc">A fawn with a pink bow leaps above radio waves and floating Arabic text.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Pixel NLP and signal stream</title>
+  <desc id="desc">A pixel fawn with a pink bow leaps over pastel radio waves and Arabic diacritics.</desc>
   <style>
-    .bg{fill:#0d1117}
-    .wave{fill:none;stroke:#ff7eb6;stroke-width:3;stroke-linecap:round;animation:wavePulse 2s ease-in-out infinite alternate}
-    .wave-blue{fill:none;stroke:#58a6ff;stroke-width:2.5;stroke-linecap:round;animation:wavePulse 2.5s ease-in-out infinite alternate-reverse}
-    .arabic{fill:#f2cc60;font:700 18px sans-serif;animation:drift 3s ease-in-out infinite}
-    .grass{fill:#2ea043}
-    .deer-leap{animation:waveJump 4.5s infinite cubic-bezier(.35,0,.25,1)}
-    @keyframes wavePulse{from{opacity:.4}to{opacity:1}}
-    @keyframes drift{50%{transform:translateY(-7px)}}
-    @keyframes waveJump{0%,100%{transform:translate(30px,310px)}35%{transform:translate(135px,165px) rotate(-18deg)}70%{transform:translate(235px,310px) rotate(5deg)}}
-    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    .wave{fill:none;stroke:#FF9EC7;stroke-width:4;stroke-linecap:square;animation:pulse 1.8s steps(2,end) infinite alternate}
+    .wave-blue{fill:none;stroke:#C7CEEA;stroke-width:3;stroke-linecap:square;animation:pulse 2.4s steps(2,end) infinite alternate-reverse}
+    .word{fill:#FFD6E7;font:700 18px sans-serif;animation:drift 2.6s ease-in-out infinite alternate}
+    .leaper{animation:leap 4.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}
+    .ear-bow{animation:wiggle 1.2s steps(2,end) infinite;transform-box:fill-box;transform-origin:center}
+    .eye{animation:blink 3.2s steps(1,end) infinite}
+    @keyframes pulse{to{opacity:.38}}
+    @keyframes drift{to{transform:translateY(-7px)}}
+    @keyframes leap{0%,12%{transform:translate(0,0)}35%{transform:translate(92px,-145px) rotate(-12deg)}60%,72%{transform:translate(172px,0)}88%{transform:translate(92px,-145px) rotate(12deg)}100%{transform:translate(0,0)}}
+    @keyframes wiggle{50%{transform:rotate(9deg)}}
+    @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+    @media(prefers-reduced-motion:reduce){.wave,.wave-blue,.word,.leaper,.ear-bow,.eye{animation:none}}
   </style>
-  <rect class="bg" width="320" height="380" rx="12"/>
-  <text class="arabic" x="65" y="95">تَشْكِيل</text>
-  <text class="arabic" x="195" y="130">{ code }</text>
-  <text class="arabic" x="125" y="65">شُكْرًا</text>
-  <path class="wave" d="M20,245 Q65,195 110,245 T200,245 T290,245"/>
-  <path class="wave-blue" d="M20,275 Q65,235 110,275 T200,275 T290,275"/>
-  <rect class="grass" x="0" y="355" width="320" height="25" rx="6"/>
-  <g class="deer-leap">
-    <path d="M12,26 2,38 6,40 16,28Zm6,0L10,40l4,2 11-14m11-2 12,8-3,4-14-9m5-5 13,7-2,4-15-7" fill="#b5763a"/>
-    <path d="m8,18-8-6 4,11z" fill="#fff5eb"/>
-    <rect x="8" y="14" width="34" height="15" rx="7" fill="#d49355"/>
-    <circle cx="16" cy="19" r="1.5" fill="#fff5eb"/><circle cx="22" cy="17" r="1.5" fill="#fff5eb"/>
-    <path d="M34,18 40,2 52,4 54,11 43,14 42,22Z" fill="#d49355"/>
-    <circle cx="53" cy="7" r="2" fill="#2b1d14"/><circle cx="46" cy="7" r="1.8" fill="#111"/>
-    <circle cx="46.5" cy="6.5" r=".6" fill="#fff"/>
-    <path d="M43,2 41,-8m1,4 4-3m-5,1-4-3" stroke="#f5deb3" stroke-width="2" stroke-linecap="round" fill="none"/>
-    <path d="m41,1-6-4v7zm0,0 6-4v7z" fill="#ff4d94"/><circle cx="41" cy="1" r="2.2" fill="#ffb3d1"/>
-  </g>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#FFF9FB" opacity=".14"/></pattern>
+    <symbol id="fawn" viewBox="0 0 44 50">
+      <g fill="#8C6D58"><rect x="4" y="4" width="12" height="14"/><rect x="28" y="3" width="12" height="15"/><rect x="7" y="8" width="30" height="25"/><rect x="10" y="29" width="24" height="14"/><rect x="3" y="30" width="7" height="7"/><rect x="12" y="38" width="5" height="11"/><rect x="18" y="39" width="5" height="10"/><rect x="24" y="39" width="5" height="10"/><rect x="29" y="38" width="5" height="11"/></g>
+      <g fill="#D4B499"><rect x="6" y="6" width="8" height="10"/><rect x="30" y="5" width="8" height="11"/><rect x="9" y="10" width="26" height="21"/><rect x="12" y="31" width="20" height="10"/><rect x="14" y="39" width="2" height="8"/><rect x="20" y="40" width="2" height="7"/><rect x="26" y="40" width="2" height="7"/><rect x="30" y="39" width="2" height="8"/></g>
+      <g fill="#FFFDFB"><rect x="8" y="8" width="4" height="6"/><rect x="32" y="7" width="4" height="7"/><rect x="18" y="32" width="8" height="8"/><path d="M14 32h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/><path d="M28 34h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/><rect x="4" y="32" width="4" height="3"/><rect x="13" y="47" width="4" height="2"/><rect x="19" y="47" width="4" height="2"/><rect x="25" y="47" width="4" height="2"/><rect x="30" y="47" width="4" height="2"/></g>
+      <g class="eye" fill="#47343D"><rect x="12" y="17" width="7" height="9"/><rect x="25" y="17" width="7" height="9"/><rect x="13" y="18" width="2" height="2" fill="#FFFDFB"/><rect x="26" y="18" width="2" height="2" fill="#FFFDFB"/><rect x="14" y="23" width="4" height="2" fill="#FFD6E7"/><rect x="27" y="23" width="4" height="2" fill="#FFD6E7"/></g>
+      <rect x="19" y="25" width="6" height="4" fill="#FFFDFB"/><rect x="21" y="26" width="3" height="2" fill="#8C6D58"/>
+      <g class="ear-bow"><rect x="5" y="6" width="5" height="4" fill="#FFD6E7"/><rect x="13" y="6" width="5" height="4" fill="#FF9EC7"/><rect x="10" y="7" width="4" height="3" fill="#FF9EC7"/><rect x="11" y="8" width="2" height="1" fill="#FFFDFB"/></g>
+      <g><rect x="16" y="30" width="13" height="4" fill="#FFD6E7"/><rect x="12" y="29" width="5" height="4" fill="#FF9EC7"/><rect x="28" y="29" width="5" height="4" fill="#FF9EC7"/><rect x="21" y="30" width="4" height="4" fill="#FF9EC7"/></g>
+    </symbol>
+  </defs>
+  <rect width="320" height="380" rx="12" fill="#1F181D"/>
+  <rect width="320" height="380" rx="12" fill="url(#dots)"/>
+  <text x="20" y="29" fill="#FFFDFB" font-family="Courier New,monospace" font-size="12" font-weight="700">NLP · SIGNAL GROVE</text>
+  <text class="word" x="30" y="88">تَشْكِيل</text>
+  <text class="word" x="188" y="123">{ code }</text>
+  <text class="word" x="120" y="67">شُكْرًا</text>
+  <path class="wave" d="M20 218h16l8-12 8 24 8-24 8 12h24l8-12 8 24 8-24 8 12h24l8-12 8 24 8-24 8 12h24l8-12 8 24 8-24 8 12h16"/>
+  <path class="wave-blue" d="M20 250h16l8-12 8 24 8-24 8 12h24l8-12 8 24 8-24 8 12h24l8-12 8 24 8-24 8 12h24l8-12 8 24 8-24 8 12h16"/>
+  <path d="M0 350h320v30H0z" fill="#B5EAD7"/><path d="M0 350h320v5H0z" fill="#C7CEEA"/>
+  <g class="leaper"><g transform="translate(18 276)"><use href="#fawn" width="65" height="74"/></g></g>
+  <g fill="#FFD6E7"><path d="M257 162h4v12h-4zm-4 4h12v4h-12z"/><path d="M72 153h3v9h-3zm-3 3h9v3h-9z"/></g>
 </svg>
